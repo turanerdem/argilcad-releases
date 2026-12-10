@@ -11,6 +11,58 @@ All notable changes to ArgilCAD will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.15] - 2026-12-10
+
+Prints that come out right the first time, and a way to price, sell and
+share them. This update is required.
+
+### Added
+
+- **Printability score.** Every print gets a score out of 100, each plate
+  its own, and the Timeline shows how each version changed it.
+- **One-click print fixes.** When a wall, a hole or a gap is too thin and
+  one of your model's numbers sets it, the finding offers the fix ("Wall
+  thickness 0.6 → 0.8 mm") and then tells you whether it worked.
+- **Price quote.** File › Price quote… makes a PDF quote for your customer
+  and a separate cost breakdown for you.
+- **Publish package.** Pictures in each site's shapes, the files, a written
+  description and step-by-step upload notes for Printables, MakerWorld and
+  Creality Cloud.
+- **Packing by real shape.** Parts nest into one another's corners and
+  holes, and may lie at an angle when that saves a plate; a part longer
+  than the bed is laid across it instead of being cut.
+- **Orientation for strength.** Mark where a part is held and where the
+  force bears, and it is laid so its layers carry the load. Thin pins and
+  arms standing up are pointed out.
+- **Pauses and colour changes.** Pockets for magnets or nuts pause the
+  print at the right layer, and colours stacked on a one-filament printer
+  get a filament change.
+- **Fit calibration.** Print a small test coupon once; pins, keys, snap
+  fits and the AI then use the fit your printer really has.
+- **Better print files.** Painted supports, a plate picture for your
+  slicer, stronger screw holes, and round holes that print lying down
+  without supports.
+- **More for printing straight to your printer.** Profiles for the
+  Creality K1, K2, Hi and Ender-3 V3 families (only the K1 has printed so
+  far), any nozzle size, a short Fine tune, a layer-by-layer preview
+  coloured by kind or speed, slicing in the background, saving the G-code
+  for a USB stick, and a notification when a print ends.
+- **Smaller tool bins.** Tool pockets are packed by their real outlines.
+- **AI assistants** can make price quotes and publish packages.
+
+### Changed
+
+- Faster: re-running a large imported model takes about a third of the
+  time, its first print layout takes seconds instead of minutes, and the
+  app uses less power while idle.
+- Parts are turned onto the side that needs the least support.
+- A G-code saved for a USB stick comes off your spool only when you say it
+  printed.
+- Security and stability improvements.
+- AI assistants: this version works with argilcad-mcp 0.1.8, which lists
+  the new tools. `npx` picks it up by itself; Claude Desktop users download
+  the extension again.
+
 ## [1.0.14] - 2026-11-25
 
 Bring in your own models, keep track of your filament, and print straight

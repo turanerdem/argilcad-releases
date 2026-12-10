@@ -12,6 +12,62 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) temel alınarak
 hazırlanmıştır ve bu proje [Anlamsal Sürümleme](https://semver.org/lang/tr/)
 kurallarına uyar.
 
+## [1.0.15] - 2026-12-10
+
+İlk seferde doğru çıkan baskılar; bunları fiyatlamanın, satmanın ve
+paylaşmanın yolu. Bu güncelleme zorunludur.
+
+### Eklendi
+
+- **Basılabilirlik puanı.** Her baskı 100 üzerinden bir puan alır, her
+  tabla kendi puanını; Zaman Çizelgesi her sürümün puanı nasıl
+  değiştirdiğini gösterir.
+- **Tek tıkla baskı düzeltmeleri.** Bir duvar, delik ya da boşluk fazla
+  inceyse ve onu modelinizin bir ölçüsü belirliyorsa, bulgu düzeltmeyi
+  önerir ("Duvar kalınlığı 0.6 → 0.8 mm") ve ardından işe yarayıp
+  yaramadığını söyler.
+- **Fiyat teklifi.** Dosya › Fiyat teklifi… müşteriniz için bir PDF teklif,
+  sizin için ayrı bir maliyet dökümü hazırlar.
+- **Yayın paketi.** Printables, MakerWorld ve Creality Cloud için her
+  sitenin biçimlerinde görseller, dosyalar, yazılmış bir açıklama ve adım
+  adım yükleme notları.
+- **Gerçek şekle göre dizme.** Parçalar birbirinin köşesine ve deliğine
+  yerleşir, bir tabla kazandıracaksa açılı da yatabilir; tabladan uzun bir
+  parça kesilmek yerine çaprazına yatırılır.
+- **Dayanıma göre yön.** Parçanın nereden tutulduğunu ve kuvvetin nereye
+  bindiğini işaretleyin; katmanları yükü taşıyacak şekilde yatırılır. Dik
+  duran ince pimler ve kollar belirtilir.
+- **Duraklatma ve renk değişimi.** Mıknatıs ya da somun yuvaları baskıyı
+  doğru katmanda duraklatır; tek filamentli yazıcıda üst üste gelen renkler
+  için filament değişimi eklenir.
+- **Geçme ayarı ölçümü.** Küçük bir test parçasını bir kez basın; pimler,
+  kamalar, geçmeli bağlantılar ve yapay zekâ yazıcınızın gerçek boşluğunu
+  kullanır.
+- **Daha iyi baskı dosyaları.** Boyanmış destekler, dilimleyiciniz için
+  tabla resmi, daha sağlam vida delikleri ve yatay basılırken destek
+  istemeyen yuvarlak delikler.
+- **Doğrudan yazıcıya baskıda daha fazlası.** Creality K1, K2, Hi ve
+  Ender-3 V3 aileleri için profiller (şimdiye dek yalnızca K1'de basıldı),
+  her nozül çapı, kısa bir İnce ayar, türe ya da hıza göre renklenen
+  katman katman önizleme, arka planda dilimleme, G-code'u USB bellek için
+  kaydetme ve baskı bitince bildirim.
+- **Daha küçük alet kutuları.** Alet yuvaları gerçek dış hatlarına göre
+  dizilir.
+- **Yapay zekâ asistanları** fiyat teklifi ve yayın paketi hazırlayabilir.
+
+### Değişti
+
+- Daha hızlı: büyük bir içe aktarılmış modeli yeniden çalıştırmak yaklaşık
+  üçte bir sürede biter, ilk baskı yerleşimi dakikalar yerine saniyeler
+  sürer ve uygulama boştayken daha az güç harcar.
+- Parçalar en az destek gerektiren yüzlerine çevrilir.
+- USB bellek için kaydedilen bir G-code, siz basıldığını söyleyene dek
+  makaranızdan düşülmez.
+- Güvenlik ve kararlılık iyileştirmeleri.
+- Yapay zekâ asistanları: bu sürüm, yeni araçları listeleyen argilcad-mcp
+  0.1.8 ile çalışır. `npx` onu kendiliğinden alır; Claude Desktop
+  kullananlar eklentiyi yeniden indirir.
+
 ## [1.0.14] - 2026-11-25
 
 Kendi modellerinizi getirin, filamentinizi takip edin, doğrudan yazıcınıza
