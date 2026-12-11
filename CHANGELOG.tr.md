@@ -12,7 +12,7 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) temel alınarak
 hazırlanmıştır ve bu proje [Anlamsal Sürümleme](https://semver.org/lang/tr/)
 kurallarına uyar.
 
-## [1.0.15] - 2026-12-10
+## [1.0.15] - 2026-12-11
 
 İlk seferde doğru çıkan baskılar; bunları fiyatlamanın, satmanın ve
 paylaşmanın yolu. Bu güncelleme zorunludur.
